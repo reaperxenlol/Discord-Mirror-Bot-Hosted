@@ -1,0 +1,14 @@
+[project]
+name = "repl-nix-workspace"
+version = "0.1.0"
+description = "Add your description here"
+requires-python = ">=3.11"
+dependencies = [
+    "aiohttp>=3.13.3",
+    "discord-py[voice]>=2.6.4",
+    "flask>=3.1.2",
+    "openai>=2.16.0",
+    "psycopg2-binary>=2.9.11",
+    "replicate>=1.0.7",
+    "requests>=2.32.5",
+]
